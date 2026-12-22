@@ -158,7 +158,7 @@ for (grp in age_grp){
   
   res_df_STVC_year <- as.data.frame(do.call(rbind, res_samples_STVC_year))
   
-  # saveRDS(res_df_STVC_year, paste0("res_df_STVC_GR_",grp,".rds"))###
+  # saveRDS(res_df_STVC_year, paste0("res_df_STVC_IT_",grp,".rds"))###
   
   rm(mod_TS_STVC_year, res_STVC_year,  res_df_STVC_year)
 }
